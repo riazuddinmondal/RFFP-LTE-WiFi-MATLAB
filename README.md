@@ -65,7 +65,7 @@ The repository provides implementations and evaluation utilities for LSBoost, KN
 
 The original and processed RF fingerprint datasets and other restricted research materials are not included. Reproduction of numerical results requires authorized access to the corresponding research data.
 
-**Earlier version DOI (v0.1.3, author-reported):** https://doi.org/10.5281/zenodo.23567257. This DOI does not cover v0.1.3. New version DOI pending deposit.
+Archived software release DOI (v0.1.3): https://doi.org/10.5281/zenodo.24507475. This DOI corresponds to the software release cited in the manuscript.
 
 
 ## Supplementary source and aggregate verification (v0.1.3)
