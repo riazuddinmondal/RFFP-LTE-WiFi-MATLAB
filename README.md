@@ -59,18 +59,18 @@ The repository's `.gitignore` provides basic safeguards against accidental inclu
 
 The MATLAB evaluation software is maintained in this GitHub repository and archived through Zenodo for long-term preservation and citation.
 
-Version **v0.1.2** restores the complete publicly releasable MATLAB source-code directory structure, including the 10-fold evaluation, DNN, fingerprint parsing, supporting utilities, and validation folders.
+Version **v0.1.3** restores the complete publicly releasable MATLAB source-code directory structure, including the 10-fold evaluation, DNN, fingerprint parsing, supporting utilities, and validation folders.
 
 The repository provides implementations and evaluation utilities for LSBoost, KNN, AHC, FCM, DNN, and hierarchical FastKAN approaches to outdoor LTE/Wi-Fi radio-frequency fingerprint positioning.
 
 The original and processed RF fingerprint datasets and other restricted research materials are not included. Reproduction of numerical results requires authorized access to the corresponding research data.
 
-**Earlier version DOI (v0.1.2, author-reported):** https://doi.org/10.5281/zenodo.23567257. This DOI does not cover v0.1.3. New version DOI pending deposit.
+**Earlier version DOI (v0.1.3, author-reported):** https://doi.org/10.5281/zenodo.23567257. This DOI does not cover v0.1.3. New version DOI pending deposit.
 
 
 ## Supplementary source and aggregate verification (v0.1.3)
 
-Additional original MATLAB entry points for compact MLP/ELM ten-fold and bidirectional cross-campaign experiments are included in `rffp_lightweight/` and `rffp_crosscampaign/`. Aggregate-only public verification is in `public_verification_v0.1.3/`. See `SOURCE_REVIEW_v0.1.3.md` for audit scope and outstanding checks. **The original v0.1.2 archival DOI does not cover these additions. The v0.1.3 DOI will be recorded after deposit.** No restricted input data or saved prediction arrays are distributed.
+Additional original MATLAB entry points for compact MLP/ELM ten-fold and bidirectional cross-campaign experiments are included in `rffp_lightweight/` and `rffp_crosscampaign/`. Aggregate-only public verification is in `public_verification_v0.1.3/`. See `SOURCE_REVIEW_v0.1.3.md` for audit scope and outstanding checks. **The original v0.1.3 archival DOI does not cover these additions. The v0.1.3 DOI will be recorded after deposit.** No restricted input data or saved prediction arrays are distributed.
 
 ## Verification on 24 November 2026
 
