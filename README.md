@@ -47,7 +47,8 @@ All six methods were independently executed for route-grouped outer Fold 1 (Repr
 
 ## License and citation
 
-Copyright (c) 2026 Riaz Uddin Mondal. The MATLAB software is distributed under the [MIT License](LICENSE). The license does **not** apply to third-party dependencies or restricted research data. Citation metadata are in [CITATION.cff](CITATION.cff). A persistent DOI may be added after archival publication.
+Copyright (c) 2026 Riaz Uddin Mondal. The MATLAB software is distributed under the [MIT License](LICENSE). The license does **not** apply to third-party dependencies or restricted research data. Citation metadata are in [CITATION.cff](CITATION.cff). The archived software release (v0.1.3) is available at
+https://doi.org/10.5281/zenodo.24507475.
 
 ## Responsible Use and Data Protection
 
@@ -70,7 +71,7 @@ Archived software release DOI (v0.1.3): https://doi.org/10.5281/zenodo.24507475.
 
 ## Supplementary source and aggregate verification (v0.1.3)
 
-Additional original MATLAB entry points for compact MLP/ELM ten-fold and bidirectional cross-campaign experiments are included in `rffp_lightweight/` and `rffp_crosscampaign/`. Aggregate-only public verification is in `public_verification_v0.1.3/`. See `SOURCE_REVIEW_v0.1.3.md` for audit scope and outstanding checks. **The original v0.1.3 archival DOI does not cover these additions. The v0.1.3 DOI will be recorded after deposit.** No restricted input data or saved prediction arrays are distributed.
+Additional original MATLAB entry points for compact MLP/ELM ten-fold and bidirectional cross-campaign experiments are included in `rffp_lightweight/` and `rffp_crosscampaign/`. Aggregate-only public verification is in `public_verification_v0.1.3/`. See `SOURCE_REVIEW_v0.1.3.md` for audit scope and outstanding checks. **These additions are included in the archived software release v0.1.3, available at https://doi.org/10.5281/zenodo.24507475.** No restricted input data or saved prediction arrays are distributed.
 
 ## Verification on 24 November 2026
 
