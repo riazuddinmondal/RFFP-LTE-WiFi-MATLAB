@@ -43,7 +43,7 @@ The code cannot independently reproduce the published numerical results without 
 
 ## Reproducibility status
 
-All six methods were independently executed for route-grouped outer Fold 1 (Representation C; 12,651 test samples), with agreement against archived summary metrics. Sample-level positioning-error comparisons were also completed for LSBoost, FCM, tuned DNN, and hierarchical FastKAN. Archived aggregate results covering all ten folds were reconstructed from private saved outputs. **The remaining nine folds have not been independently retrained as part of this release validation.** See [REPRODUCIBILITY_VALIDATION.md](REPRODUCIBILITY_VALIDATION.md).
+All six original positioning methods were independently executed for route-grouped outer Fold 1 (Representation C; 12,651 test samples), with agreement against archived summary metrics. Sample-level positioning-error comparisons were also completed for LSBoost, FCM, tuned DNN, and hierarchical FastKAN. Archived aggregate results covering all ten folds were reconstructed from private saved outputs. **The remaining nine folds have not been independently retrained as part of this release validation.** See [REPRODUCIBILITY_VALIDATION.md](REPRODUCIBILITY_VALIDATION.md).
 
 ## License and citation
 
@@ -62,7 +62,7 @@ The MATLAB evaluation software is maintained in this GitHub repository and archi
 
 Version **v0.1.3** restores the complete publicly releasable MATLAB source-code directory structure, including the 10-fold evaluation, DNN, fingerprint parsing, supporting utilities, and validation folders.
 
-The repository provides implementations and evaluation utilities for LSBoost, KNN, AHC, FCM, DNN, and hierarchical FastKAN approaches to outdoor LTE/Wi-Fi radio-frequency fingerprint positioning.
+The repository provides implementations and evaluation utilities for LSBoost, KNN, AHC, FCM, tuned DNN, hierarchical FastKAN, compact MLP, and ELM approaches to outdoor LTE/Wi-Fi radio-frequency fingerprint positioning.
 
 The original and processed RF fingerprint datasets and other restricted research materials are not included. Reproduction of numerical results requires authorized access to the corresponding research data.
 
